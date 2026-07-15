@@ -12,7 +12,7 @@ Helping D2C brands scale profitably through performance marketing, business anal
     <img src="https://img.shields.io/badge/Email-mdazharimam58%40gmail.com-red?style=for-the-badge&logo=gmail">
 </a>
 
-<a href="YOUR_LINKEDIN_URL">
+<a href="https://www.linkedin.com/in/md-azharul-imam/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin">
 </a>
 
