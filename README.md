@@ -173,8 +173,6 @@ Worked on:
 
 ### 📈 Seller Growth Case Study
 
-## 📈 Seller Growth Case Study
-
 👉 [View Complete Case Study](https://github.com/Azhar-Imam-0/seller-growth-case-study)
 ---
 
