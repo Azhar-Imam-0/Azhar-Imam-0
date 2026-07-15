@@ -171,9 +171,11 @@ Worked on:
 
 # 📂 Featured Portfolio
 
-### 📊 Seller Growth Case Study
+### 📈 Seller Growth Case Study
 
-A real business case demonstrating campaign optimization, pricing review, profitability analysis, and seller growth using anonymized business data.
+<a href="https://github.com/Azhar-Imam-0/seller-growth-case-study">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Azhar-Imam-0&repo=seller-growth-case-study" />
+</a>.
 
 ---
 
