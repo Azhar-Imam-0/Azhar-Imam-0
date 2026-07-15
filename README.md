@@ -173,10 +173,9 @@ Worked on:
 
 ### 📈 Seller Growth Case Study
 
-<a href="https://github.com/Azhar-Imam-0/seller-growth-case-study">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Azhar-Imam-0&repo=seller-growth-case-study" />
-</a>.
+## 📈 Seller Growth Case Study
 
+👉 [View Complete Case Study](https://github.com/Azhar-Imam-0/seller-growth-case-study)
 ---
 
 ### 📈 Marketing Analytics Dashboard
