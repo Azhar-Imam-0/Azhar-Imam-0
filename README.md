@@ -24,7 +24,7 @@ Performance Marketing and E-commerce Growth professional with **4.5 years of tot
 ## PROFESSIONAL EXPERIENCE
 
 ### ShopDeck — Growth Manager
-**March 2025 – Present | Bengaluru, India**
+**March 2025 – November 2026 | Bengaluru, India**
 
 - Lead paid acquisition optimisation and growth initiatives for D2C and e-commerce sellers, with a focus on campaign efficiency and seller profitability.
 - Independently work across **Meta Ads and Google Ads**, using campaign diagnostics, audience and keyword analysis, creative evaluation, conversion tracking and budget pacing to improve performance.
